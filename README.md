@@ -66,3 +66,7 @@ If any side spins in reverse or controls are mirrored, adjust the boolean flags 
 2. Select **Board:** `ESP32 Dev Module`.
 3. Disconnect the 5V wire between the L298N and ESP32 while uploading via USB.
 4. Upload the sketch, reconnect power, pair your Android phone with **`ESP32_4WD_BT`**, and connect from the control app.
+## Circuit Diagram
+
+![ESP32 4WD L298N Wiring Diagram](2228de3b-fd34-42d7-b0b7-2c5d8086d47e.jfif
+)
