@@ -70,3 +70,4 @@ If any side spins in reverse or controls are mirrored, adjust the boolean flags 
 
 ![ESP32 4WD L298N Wiring Diagram](2228de3b-fd34-42d7-b0b7-2c5d8086d47e.jfif
 )
+[Watch Demo Video](video_2026-12-10_08-59-23)
